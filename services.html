@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<!-- ============================================
+   FILE: services.html
+   Business: E&S Auto Repair And Sales LLC
+   Built by: Ctrl Alt Elite LLC
+   ============================================ -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | E&S Auto Repair And Sales LLC | Harrisburg, PA</title>
+  <meta name="description" content="Auto repair, oil changes, PA state inspections, brake service, engine diagnostics, tire service, and pre-owned vehicle sales in Harrisburg, PA." />
+  <meta property="og:title" content="Services | E&S Auto Repair And Sales LLC" />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="container nav__inner">
+    <a href="index.html" class="nav__logo">
+      <svg class="nav__logo-svg" viewBox="0 0 210 58" xmlns="http://www.w3.org/2000/svg">
+        <!-- Outer tire ring -->
+        <circle cx="29" cy="29" r="23" fill="none" stroke="#2E6FD8" stroke-width="3.5"/>
+        <circle cx="29" cy="29" r="16" fill="none" stroke="#1A4DB5" stroke-width="1.8"/>
+        <circle cx="29" cy="29" r="6.5" fill="#2E6FD8"/>
+        <!-- Tread dashes on outer ring -->
+        <line x1="29" y1="6" x2="29" y2="10" stroke="#2E6FD8" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="29" y1="48" x2="29" y2="52" stroke="#2E6FD8" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="6" y1="29" x2="10" y2="29" stroke="#2E6FD8" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="48" y1="29" x2="52" y2="29" stroke="#2E6FD8" stroke-width="2.5" stroke-linecap="round"/>
+        <!-- Wrench diagonal -->
+        <g transform="rotate(-42,29,29)">
+          <rect x="22.5" y="4" width="5" height="24" rx="2.5" fill="#FFFFFF" opacity="0.92"/>
+          <ellipse cx="25" cy="4"  rx="5.5" ry="4.5" fill="#FFFFFF" opacity="0.92"/>
+          <ellipse cx="25" cy="28" rx="5.5" ry="4.5" fill="#FFFFFF" opacity="0.92"/>
+        </g>
+        <!-- Speed lines right of wheel -->
+        <line x1="56" y1="19" x2="74" y2="19" stroke="#2E6FD8" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+        <line x1="58" y1="27" x2="78" y2="27" stroke="#1756C8" stroke-width="2"   stroke-linecap="round" opacity="0.6"/>
+        <line x1="56" y1="35" x2="74" y2="35" stroke="#2E6FD8" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+        <!-- E&S large text -->
+        <text x="80" y="24" font-family="Barlow Condensed,sans-serif" font-weight="900" font-size="24" fill="#FFFFFF" letter-spacing="1">E&amp;S</text>
+        <!-- AUTO blue pill -->
+        <rect x="80" y="28" width="58" height="15" rx="2" fill="#1A4DB5"/>
+        <text x="109" y="39.5" font-family="Barlow Condensed,sans-serif" font-weight="700" font-size="11.5" fill="#FFFFFF" letter-spacing="2.5" text-anchor="middle">AUTO</text>
+        <!-- Sub text -->
+        <text x="80" y="55" font-family="Barlow Condensed,sans-serif" font-weight="600" font-size="9.5" fill="#7B90BB" letter-spacing="1">REPAIR &amp; SALES LLC</text>
+      </svg>
+    </a>
+    <ul class="nav__links">
+      <li><a href="index.html"    data-page="index.html">Home</a></li>
+      <li><a href="services.html" data-page="services.html">Services</a></li>
+      <li><a href="about.html"    data-page="about.html">About</a></li>
+      <li><a href="reviews.html"  data-page="reviews.html">Reviews</a></li>
+      <li><a href="contact.html"  data-page="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav__call">
+      <a href="tel:+17175124602" class="btn-primary" style="font-size:12px;padding:10px 22px;">&#128222; 717-512-4602</a>
+    </div>
+    <button class="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu">
+  <ul>
+    <li><a href="index.html"    data-page="index.html">Home</a></li>
+    <li><a href="services.html" data-page="services.html">Services</a></li>
+    <li><a href="about.html"    data-page="about.html">About</a></li>
+    <li><a href="reviews.html"  data-page="reviews.html">Reviews</a></li>
+    <li><a href="contact.html"  data-page="contact.html">Contact</a></li>
+  </ul>
+  <div class="mobile-menu__bottom">
+    <a href="tel:+17175124602" class="mobile-menu__phone">&#128222; Call: 717-512-4602</a>
+    <a href="sms:+17177125899" class="mobile-menu__phone" style="color:var(--color-text-muted);">&#128172; Text: 717-712-5899</a>
+  </div>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="container">
+    <span class="label">What We Offer</span>
+    <h1 class="page-hero__title">Our Services</h1>
+    <div class="accent-line"></div>
+    <p class="page-hero__sub">Reliable work. Fair prices. Done right. All makes and models welcome — from oil changes to full engine repair.</p>
+  </div>
+</div>
+
+<!-- OIL CHANGE HIGHLIGHT -->
+<section class="section" style="padding-bottom:0;">
+  <div class="container">
+    <div style="background:var(--color-surface);border:1px solid var(--color-border);border-left:3px solid var(--color-accent);border-radius:var(--radius);padding:28px 28px 28px 24px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;margin-bottom:60px;">
+      <div>
+        <span class="label" style="margin-bottom:6px;">Special Offer</span>
+        <div style="font-family:var(--font-heading);font-size:clamp(1.5rem,4vw,2.2rem);font-weight:900;color:var(--color-primary);text-transform:uppercase;letter-spacing:0.02em;margin-bottom:6px;">Full Synthetic Oil Change</div>
+        <div style="font-family:var(--font-heading);font-size:1.8rem;font-weight:900;color:var(--color-blue-bright);">Starting at $59.99</div>
+        <ul style="margin-top:14px;display:flex;flex-direction:column;gap:6px;">
+          <li style="display:flex;align-items:center;gap:8px;font-size:0.9rem;color:var(--color-text-muted);"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg> Full Synthetic Oil &amp; High Quality Filter</li>
+          <li style="display:flex;align-items:center;gap:8px;font-size:0.9rem;color:var(--color-text-muted);"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg> FREE Fluid Check &amp; Top-Off</li>
+          <li style="display:flex;align-items:center;gap:8px;font-size:0.9rem;color:var(--color-text-muted);"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--color-accent)" stroke-width="2.5" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg> Quick &amp; Professional Service</li>
+        </ul>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px;align-items:flex-start;">
+        <div style="font-family:var(--font-heading);font-size:11px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--color-text-muted);">No Appointment Needed!</div>
+        <a href="tel:+17175124602" class="btn-primary">&#128222; Call Now</a>
+        <a href="contact.html" class="btn-ghost">Schedule Service</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FULL SERVICES GRID -->
+<section class="section">
+  <div class="container">
+    <span class="label">All Services</span>
+    <h2 class="section-title">Everything We Handle</h2>
+    <div class="accent-line"></div>
+    <div class="services-full-grid">
+
+      <div class="service-full-card">
+        <div class="service-full-card__icon">&#128295;</div>
+        <div>
+          <div class="service-full-card__name">Oil Change &amp; Lube</div>
+          <p class="service-full-card__desc">Full synthetic oil change starting at $59.99. Includes a high-quality filter replacement, comprehensive fluid check, and free top-off on all fluids. Quick and professional — no appointment needed.</p>
+        </div>
+      </div>
+
+      <div class="service-full-card">
+        <div class="service-full-card__icon">&#128721;</div>
+        <div>
+          <div class="service-full-card__name">Brake System Service &amp; Repair</div>
+          <p class="service-full-card__desc">Complete brake inspection, pad replacement, rotor resurfacing or replacement, and brake fluid service. We keep your stopping power where it needs to be — safe and reliable.</p>
+        </div>
+      </div>
+
+      <div class="service-full-card">
+        <div class="service-full-card__icon">&#128203;</div>
+        <div>
+          <div class="service-full-card__name">PA State Inspection &amp; Emissions</div>
+          <p class="service-full-card__desc">Official Pennsylvania Safety Inspection and Emissions Testing. Our certified technicians get you in and out fast, keeping you road-legal and worry-free.</p>
+        </div>
+      </div>
+
+      <div class="service-full-card">
+        <div class="service-full-card__icon">&#128268;</div>
+        <div>
+          <div class="service-full-card__name">Engine Diagnostics</div>
+          <p class="service-full-card__desc">Check engine light, unusual sounds, or performance issues? We run a full computer diagnostic scan to pinpoint the exact problem — then explain it in plain English before any work begins.</p>
+        </div>
+      </div>
+
+      <div class="service-full-card">
+        <div class="service-full-card__icon">&#9881;</div>
+        <div>
+          <div class="service-full-card__name">Transmission Service &amp; Repair</div>
+          <p class="service-full-card__desc">From transmission fluid flushes to full transmission repairs, we handle automatic and manual systems. Slipping gears or rough shifts? We'll diagnose and fix it correctly.</p>
+        </div>
+      </div>
+
+      <div class="service-full-card">
+        <div class="service-full-card__icon">&#9889;</div>
+        <div>
+          <div class="service-full-card__name">Electrical Repair</div>
+          <p class="service-full-card__desc">Battery, alternator, starter, and full vehicle electrical system diagnostics and repair. We trace the problem to the source — no guessing, no unnecessary parts replaced.</p>
+        </div>
+      </div>
+
+      <div class="service-full-card">
+        <div class="service-full-card__icon">&#127750;</div>
+        <div>
+          <div class="service-full-card__name">Air &amp; Cabin Filter Replacement</div>
+          <p class="service-full-card__desc">Engine air filters and cabin air filters inspected and replaced as needed. Clean filters improve fuel efficiency, engine performance, and the air quality inside your vehicle.</p>
+        </div>
+      </div>
+
+      <div class="service-full-card">
+        <div class="service-full-card__icon">&#128167;</div>
+        <div>
+          <div class="service-full-card__name">Vehicle Windshield Repair</div>
+          <p class="service-full-card__desc">Chips, cracks, and windshield damage repaired or replaced. We restore proper visibility and structural integrity so your vehicle is safe and passes inspection.</p>
+        </div>
+      </div>
+
+      <div class="service-full-card">
+        <div class="service-full-card__icon">&#128663;</div>
+        <div>
+          <div class="service-full-card__name">Vehicle Body &amp; Trim Repair</div>
+          <p class="service-full-card__desc">Minor body repairs, trim work, and cosmetic fixes handled in-house. We restore the look of your vehicle without the dealership price tag.</p>
+        </div>
+      </div>
+
+      <div class="service-full-card">
+        <div class="service-full-card__icon">&#128269;</div>
+        <div>
+          <div class="service-full-card__name">Pre-Purchase Vehicle Inspection</div>
+          <p class="service-full-card__desc">Buying a used car? Let us inspect it first. Our thorough pre-purchase inspection checks mechanical condition, safety systems, and helps you buy with confidence — not regret.</p>
+        </div>
+      </div>
+
+      <div class="service-full-card">
+        <div class="service-full-card__icon">&#128171;</div>
+        <div>
+          <div class="service-full-card__name">Pre-Owned Vehicle Sales</div>
+          <p class="service-full-card__desc">Shop our selection of quality pre-owned vehicles. Every car we sell is inspected, honestly described, and priced fairly. No pressure, no upsells — just a good car at a fair price.</p>
+        </div>
+      </div>
+
+      <div class="service-full-card">
+        <div class="service-full-card__icon">&#128664;</div>
+        <div>
+          <div class="service-full-card__name">Car Rental (Soliman's Rentals)</div>
+          <p class="service-full-card__desc">Need a car while yours is in the shop? We have you covered through Soliman's Rentals, located on-site. Same-day rentals available at competitive daily rates.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<div class="cta-band">
+  <div class="container">
+    <div class="cta-band__inner">
+      <div>
+        <div class="cta-band__title">Not Sure What Your Car Needs?</div>
+        <p class="cta-band__sub">Call or text us — we'll diagnose the problem and give you an honest answer.</p>
+      </div>
+      <a href="tel:+17175124602" class="btn-dark">&#128222; 717-512-4602</a>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px;">
+          <svg viewBox="0 0 58 58" xmlns="http://www.w3.org/2000/svg" style="height:48px;width:auto;flex-shrink:0;">
+            <circle cx="29" cy="29" r="23" fill="none" stroke="#2E6FD8" stroke-width="3.5"/>
+            <circle cx="29" cy="29" r="16" fill="none" stroke="#1A4DB5" stroke-width="1.8"/>
+            <circle cx="29" cy="29" r="6.5" fill="#2E6FD8"/>
+            <line x1="29" y1="6" x2="29" y2="10" stroke="#2E6FD8" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="29" y1="48" x2="29" y2="52" stroke="#2E6FD8" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="6" y1="29" x2="10" y2="29" stroke="#2E6FD8" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="48" y1="29" x2="52" y2="29" stroke="#2E6FD8" stroke-width="2.5" stroke-linecap="round"/>
+            <g transform="rotate(-42,29,29)">
+              <rect x="22.5" y="4" width="5" height="24" rx="2.5" fill="#FFFFFF" opacity="0.92"/>
+              <ellipse cx="25" cy="4"  rx="5.5" ry="4.5" fill="#FFFFFF" opacity="0.92"/>
+              <ellipse cx="25" cy="28" rx="5.5" ry="4.5" fill="#FFFFFF" opacity="0.92"/>
+            </g>
+          </svg>
+          <div>
+            <div class="footer__logo-name"><span>E&S</span> Auto Repair &amp; Sales LLC</div>
+          </div>
+        </div>
+        <p class="footer__tagline">"Quality Work. Honest Prices. Reliable Service." — Your trusted shop in Harrisburg, PA.</p>
+        <a href="mailto:esautosalesllc2025@gmail.com" style="font-size:0.85rem;color:var(--color-text-muted);">esautosalesllc2025@gmail.com</a>
+      </div>
+      <div>
+        <div class="footer__heading">Quick Links</div>
+        <ul class="footer__nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__heading">Contact Info</div>
+        <div class="footer__info">
+          <p><a href="https://www.google.com/maps/search/?api=1&query=4220+Jonestown+Rd+Harrisburg+PA+17109" target="_blank" rel="noopener">4220 Jonestown Rd<br>Harrisburg, PA 17109</a></p>
+          <p><a href="tel:+17175124602">Call: 717-512-4602</a></p>
+          <p><a href="sms:+17177125899">Text: 717-712-5899</a></p>
+          <p>Mon&#8211;Fri: 9 AM &#8211; 7 PM</p>
+          <p>Saturday: 9 AM &#8211; 4 PM</p>
+          <p>Sunday: Closed</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; 2025 E&S Auto Repair And Sales LLC. All rights reserved.</span>
+      <span>Built by Ctrl Alt Elite LLC</span>
+    </div>
+  </div>
+</footer>
+
+<a href="tel:+17175124602" class="sticky-call">&#128222; Call Us Now</a>
+<script src="main.js"></script>
+</body>
+</html>
